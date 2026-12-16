@@ -1,0 +1,68 @@
+---
+title: "When does a rental discount pay off?"
+summary: "An interactive calculator for comparing daily rates, variable costs and booked days for a rental car."
+pagekind: study rental
+---
+
+```{=html}
+<a class="back" href="index.html#projects">← All projects</a>
+<div class="story-head">
+  <p class="eyebrow">02 &nbsp; / &nbsp; Rental operations</p>
+  <h1>When does a rental discount pay off?</h1>
+  <p class="lead">If a car rents for €40 a day, how many more days would it need to book at €35 to earn the same amount after daily costs?</p>
+</div>
+<section class="workbench rent-tool" aria-labelledby="test-title">
+  <div class="work-head">
+    <div><h2 id="test-title">Try a different rate</h2><p>One car over 30 days. All figures are illustrative.</p></div>
+    <button type="button" id="reset">Reset example ↺</button>
+  </div>
+  <div class="calculator">
+    <div class="inputs">
+      <label>Current daily rate <output for="regular" id="regular-out">€40</output>
+        <input aria-label="Current daily rate" id="regular" type="range" min="25" max="100" value="40" step="1">
+      </label>
+      <label>Proposed daily rate <output for="offer" id="offer-out">€35</output>
+        <input aria-label="Proposed daily rate" id="offer" type="range" min="10" max="100" value="35" step="1">
+      </label>
+      <label>Current booked days <output for="days" id="days-out">18</output>
+        <input aria-label="Current booked days" id="days" type="range" min="1" max="30" value="18" step="1">
+      </label>
+      <label>Cost per booked day <output for="cost" id="cost-out">€8</output>
+        <input aria-label="Cost per booked day" id="cost" type="range" min="0" max="20" value="8" step="1">
+      </label>
+    </div>
+    <div id="rate-plot" role="img" aria-label="Contribution compared with the current target by days booked"></div>
+  </div>
+  <div class="result" aria-live="polite" aria-atomic="true">
+    <strong id="result-n">22 days</strong>
+    <div id="result-text">Four more days would earn €594 after daily costs, clearing the current €576 by €18.</div>
+  </div>
+  <noscript>Enable JavaScript to change the inputs. The original example is worked out below.</noscript>
+</section>
+```
+
+::: {.prose}
+
+## Why four extra days?
+
+I used a question that comes up when pricing rental cars in Vlorë, Albania. A lower price might attract bookings, but each new rental day also adds costs. I used example figures so anyone can explore the trade-off without access to private booking records.
+
+At **€40 per day**, subtracting €8 in daily costs leaves €32. Over 18 booked days that contributes **€576** toward fixed costs and profit. At **€35 per day**, each day contributes €27.
+
+Dividing €576 by €27 gives 21.33 days. A rental day is a whole unit here, so the threshold rounds up to **22 days**. At 21 days the car would still fall €9 short. At 22 days it clears the target by €18.
+
+## The limit is the calendar
+
+Try changing the current bookings to **26 days**. At the original price, the car contributes €832. Even a full 30 days at the discounted rate contributes just €810. Under those conditions the discount cannot pay for itself within the month.
+
+I’d use the threshold to decide whether a promotion is worth testing. The next question is how many extra bookings a real price cut would bring. This model can’t predict demand.
+
+## Assumptions
+
+The car is available all month, the new rate applies to every booked day and the variable cost per day stays the same. Fixed costs cancel when comparing the same car over the same month. Cleaning fees per booking, downtime, taxes and commissions would need separate inputs.
+
+[Python calculation ↓](analysis/study.py){download="study.py"} · [Calculation tests ↓](analysis/test_study.py){download="test_study.py"}
+
+:::
+
+[Next project · Fuel economy →](fuel-economy.html){.next}

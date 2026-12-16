@@ -1,0 +1,59 @@
+---
+title: "Data science portfolio"
+summary: "Independent studies in fuel economy and car rental pricing by Rugen Myrto, a student at BYU–Idaho."
+pagekind: home
+---
+
+```{=html}
+<section class="hero" aria-labelledby="name">
+  <div class="intro">
+    <p class="eyebrow">Data science portfolio</p>
+    <h1 id="name">Rugen Myrto<span>.</span></h1>
+    <p class="lead">I’m a computer science student at BYU–Idaho. I use Python and SQL to explore questions about cars, pricing, and small businesses.</p>
+    <div class="actions">
+      <a class="primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+      <a class="textlink" href="resume.html">View résumé <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <figure class="landscape" aria-label="Interactive distribution of engine size and highway miles per gallon">
+    <div class="plot">
+      <div id="surface" role="img" aria-label="The tallest peak groups smaller engines with higher highway fuel economy."></div>
+      <noscript>Smaller engines generally have higher highway MPG in this sample.</noscript>
+    </div>
+    <figcaption>
+      <div><span class="fig-num">FIG. 01</span><span>Engine size × highway MPG</span></div>
+      <div class="switch" role="group" aria-label="Filter the surface by model year">
+        <button type="button" data-year="0" aria-pressed="true">All</button>
+        <button type="button" data-year="1999" aria-pressed="false">1999</button>
+        <button type="button" data-year="2008" aria-pressed="false">2008</button>
+      </div>
+    </figcaption>
+  </figure>
+</section>
+<section id="projects" aria-labelledby="selected">
+  <div class="project-heading">
+    <h2 id="selected">Selected projects</h2>
+    <span class="total" aria-label="Two projects">02</span>
+  </div>
+  <div class="projects">
+    <a class="project-card" href="fuel-economy.html">
+      <div class="thumbnail mpg-thumb">
+        <div class="thumb-label"><span>01</span> Automotive data</div>
+        <div class="graph-mini" id="mpg-thumb" aria-hidden="true"></div>
+      </div>
+      <div class="card-head"><h3>Did cars get more efficient?</h3><span class="arrow" aria-hidden="true">↗</span></div>
+      <p>26 of 38 models gained highway MPG between 1999 and 2008. Why did the overall average barely move?</p>
+      <div class="tech">Python <b>/</b> SQL <b>/</b> Data visualization</div>
+    </a>
+    <a class="project-card" href="rental-pricing.html">
+      <div class="thumbnail rental-thumb">
+        <div class="thumb-label"><span>02</span> Rental operations</div>
+        <div class="graph-mini" id="rental-thumb" aria-hidden="true"></div>
+      </div>
+      <div class="card-head"><h3>When does a rental discount pay off?</h3><span class="arrow" aria-hidden="true">↗</span></div>
+      <p>A €5 cut in the daily rate takes four extra booked days to pay off in this example. Try your own numbers.</p>
+      <div class="tech">Python <b>/</b> JavaScript <b>/</b> Scenario analysis</div>
+    </a>
+  </div>
+</section>
+```

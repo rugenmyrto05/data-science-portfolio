@@ -1,0 +1,39 @@
+manufacturer,model,records_1999,records_2008,mpg_1999,mpg_2008,change_mpg
+hyundai,sonata,4,3,26.25,29.66667,3.41667
+toyota,corolla,3,2,32.66667,36.0,3.33333
+land rover,range rover,2,2,15.0,18.0,3.0
+toyota,camry,4,3,27.0,30.0,3.0
+toyota,land cruiser wagon 4wd,1,1,15.0,18.0,3.0
+toyota,camry solara,4,3,27.0,29.66667,2.66667
+volkswagen,gti,3,2,26.33333,29.0,2.66667
+honda,civic,5,4,31.6,33.75,2.15
+mercury,mountaineer 4wd,2,2,17.0,19.0,2.0
+nissan,pathfinder 4wd,2,2,17.0,19.0,2.0
+audi,a4,4,3,27.5,29.33333,1.83333
+chevrolet,malibu,2,3,26.5,28.33333,1.83333
+ford,explorer 4wd,4,2,17.5,19.0,1.5
+lincoln,navigator 2wd,2,1,16.5,18.0,1.5
+audi,a4 quattro,4,4,25.25,26.25,1.0
+chevrolet,c1500 suburban 2wd,1,4,17.0,18.0,1.0
+ford,expedition 2wd,2,1,17.0,18.0,1.0
+nissan,altima,2,4,28.0,29.0,1.0
+toyota,toyota tacoma 4wd,4,3,19.0,20.0,1.0
+dodge,dakota pickup 4wd,4,5,16.5,17.4,0.9
+ford,f150 pickup 4wd,5,2,16.2,17.0,0.8
+subaru,forester awd,2,4,24.5,25.25,0.75
+chevrolet,corvette,2,3,24.5,25.0,0.5
+chevrolet,k1500 tahoe 4wd,2,2,16.0,16.5,0.5
+pontiac,grand prix,3,2,26.33333,26.5,0.16667
+volkswagen,passat,4,3,27.5,27.66667,0.16667
+audi,a6 quattro,1,2,24.0,24.0,0.0
+dodge,durango 4wd,3,4,16.0,16.0,0.0
+subaru,impreza awd,4,4,26.0,26.0,0.0
+dodge,ram 1500 pickup 4wd,3,7,15.33333,15.28571,-0.04762
+volkswagen,jetta,5,4,29.2,29.0,-0.2
+dodge,caravan 2wd,6,5,22.5,22.2,-0.3
+ford,mustang,4,5,23.5,23.0,-0.5
+nissan,maxima,2,1,25.5,25.0,-0.5
+toyota,4runner 4wd,4,2,19.0,18.5,-0.5
+jeep,grand cherokee 4wd,2,6,18.5,17.33333,-1.16667
+hyundai,tiburon,2,5,27.5,25.4,-2.1
+volkswagen,new beetle,4,2,35.0,28.5,-6.5

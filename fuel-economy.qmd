@@ -1,0 +1,71 @@
+---
+title: "Did cars get more efficient?"
+summary: "An analysis of how weighting 234 EPA fuel economy records changes the answer for 38 vehicle models."
+pagekind: study fuel
+---
+
+```{=html}
+<a class="back" href="index.html#projects">← All projects</a>
+<div class="story-head">
+  <p class="eyebrow">01 &nbsp; / &nbsp; Automotive data</p>
+  <h1>Did cars get more efficient?</h1>
+  <p class="lead">In a sample of 38 models, 26 improved their highway mileage from 1999 to 2008. The overall average went up just 0.03 MPG. The difference comes down to what gets counted once.</p>
+</div>
+<section class="comparison" aria-label="Comparing highway mileage averages">
+  <div><span>One vote per record</span><strong>+0.03 <small>MPG</small></strong><p>23.427 in 1999 → 23.453 in 2008</p></div>
+  <div><span>One vote per model</span><strong>+0.81 <small>MPG</small></strong><p>22.702 in 1999 → 23.514 in 2008</p></div>
+</section>
+```
+
+::: {.prose}
+
+## Why the two answers differ
+
+When I compare cars, I usually start with a model name. The fuel economy table has a row for each listed version. That matters because some models appear more often than others, and the number of entries changes between years.
+
+Take the **Dodge Ram 1500 4WD**. It averages about 15 highway MPG in both years. It accounts for three of the 117 rows in 1999 and seven of the 117 rows in 2008. That gives a low-MPG truck more than twice the influence in the second average.
+
+To give each model the same weight, I used SQL to average highway MPG within each make, model and year. I then matched the two years and averaged the 38 changes in Python. **26 models gained mileage, 9 lost mileage and 3 stayed even.**
+
+:::
+
+```{=html}
+<section class="workbench" aria-labelledby="models-title">
+  <div class="work-head"><div><h2 id="models-title">Highway MPG by model</h2><p>Change from 1999 to 2008, in miles per US gallon</p></div>
+    <label class="field">Show
+      <select id="model-filter">
+        <option value="top">Largest changes</option>
+        <option value="all">All 38 models</option>
+        <option value="up">Improved (26)</option>
+        <option value="down">Declined (9)</option>
+        <option value="same">Unchanged (3)</option>
+      </select>
+    </label>
+  </div>
+  <div id="model-table" aria-live="polite"></div>
+  <noscript>The largest increase was the Hyundai Sonata at 3.42 MPG. The Volkswagen New Beetle had the largest decline at 6.50 MPG. The full table is available below.</noscript>
+  <div class="chart-foot">Changes use the original values before rounding. <a href="analysis/by-model.csv" download>Download table ↓</a></div>
+</section>
+```
+
+::: {.prose}
+
+## What changed under the hood?
+
+The Volkswagen New Beetle tells the clearest story. Two diesel versions in 1999 earned **41 and 44 highway MPG**. The 2008 sample has only gasoline versions. Comparing just the gasoline entries, the average rose from 27.5 to 28.5 MPG. Including the diesels turns that one-MPG gain into a 6.5-MPG decline.
+
+For a buyer, I’d compare the engine, fuel and transmission of the specific cars on offer. Even matching the model name leaves room for a different mix of cars.
+
+## Data and limits
+
+I used the [plotnine mpg dataset](https://plotnine.org/reference/mpg.html), a subset of [EPA fuel economy ratings](https://www.fueleconomy.gov/). It covers two model years and gives no sales counts. Neither average measures the fuel economy of every car on the road.
+
+I kept all 234 source records because two trims can share the same recorded fields. Removing nine repeated rows as a check changes the equal-weight gain from **0.81 to 0.75 MPG**. Both versions point in the same direction.
+
+The home page shows the same records as a smoothed surface. Higher peaks mark common combinations of engine displacement and highway MPG. Each observation adds a bell-shaped curve with widths of 0.38 liters and 2.2 MPG. Each view scales to its own highest peak.
+
+[Source CSV ↓](analysis/mpg.csv){download="mpg.csv"} · [SQL query ↓](analysis/compare.sql){download="compare.sql"} · [Python analysis ↓](analysis/study.py){download="study.py"}
+
+:::
+
+[Next project · Rental pricing →](rental-pricing.html){.next}

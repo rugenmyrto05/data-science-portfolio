@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An interactive calculator for comparing daily rates, variable costs and booked days for a rental car.">
+<meta name="theme-color" content="#faf9f5">
+<title>When does a rental discount pay off? · Rugen Myrto</title>
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/study-data.js" defer=""></script>
+<script src="assets/site.js" defer=""></script>
+</head>
+<body class="study rental" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="identity" href="index.html" aria-label="Rugen Myrto home">
+      <svg viewbox="0 0 43 33" width="42" height="33" aria-hidden="true">
+        <path d="M0 30 8 14H16L8 30ZM12 30 24 6H32L20 30ZM24 30 39 0H43V8L32 30Z" fill="currentColor"></path>
+      </svg>
+      <span>Rugen Myrto</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="home-link">Home</a>
+      <a href="index.html#projects" class="project-link">Projects</a>
+      <a href="resume.html" class="resume-link">Résumé</a>
+      <a href="https://github.com/rugenmyrto05" class="gh-profile" aria-label="Rugen Myrto on GitHub"><svg aria-hidden="true" fill="currentColor" width="21" height="21" viewbox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.88.31-1.6.82-2.16-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.16 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="main"><header id="title-block-header" class="quarto-title-block"></header>
+<a class="back" href="index.html#projects">← All projects</a>
+<div class="story-head">
+  <p class="eyebrow">02 &nbsp; / &nbsp; Rental operations</p>
+  <h1>When does a rental discount pay off?</h1>
+  <p class="lead">If a car rents for €40 a day, how many more days would it need to book at €35 to earn the same amount after daily costs?</p>
+</div>
+<section class="workbench rent-tool" aria-labelledby="test-title">
+  <div class="work-head">
+    <div><h2 id="test-title">Try a different rate</h2><p>One car over 30 days. All figures are illustrative.</p></div>
+    <button type="button" id="reset">Reset example ↺</button>
+  </div>
+  <div class="calculator">
+    <div class="inputs">
+      <label>Current daily rate <output for="regular" id="regular-out">€40</output>
+        <input aria-label="Current daily rate" id="regular" type="range" min="25" max="100" value="40" step="1">
+      </label>
+      <label>Proposed daily rate <output for="offer" id="offer-out">€35</output>
+        <input aria-label="Proposed daily rate" id="offer" type="range" min="10" max="100" value="35" step="1">
+      </label>
+      <label>Current booked days <output for="days" id="days-out">18</output>
+        <input aria-label="Current booked days" id="days" type="range" min="1" max="30" value="18" step="1">
+      </label>
+      <label>Cost per booked day <output for="cost" id="cost-out">€8</output>
+        <input aria-label="Cost per booked day" id="cost" type="range" min="0" max="20" value="8" step="1">
+      </label>
+    </div>
+    <div id="rate-plot" role="img" aria-label="Contribution compared with the current target by days booked"></div>
+  </div>
+  <div class="result" aria-live="polite" aria-atomic="true">
+    <strong id="result-n">22 days</strong>
+    <div id="result-text">Four more days would earn €594 after daily costs, clearing the current €576 by €18.</div>
+  </div>
+  <noscript>Enable JavaScript to change the inputs. The original example is worked out below.</noscript>
+</section>
+<div class="prose">
+<h2 id="why-four-extra-days">Why four extra days?</h2>
+<p>I used a question that comes up when pricing rental cars in Vlorë, Albania. A lower price might attract bookings, but each new rental day also adds costs. I used example figures so anyone can explore the trade-off without access to private booking records.</p>
+<p>At <strong>€40 per day</strong>, subtracting €8 in daily costs leaves €32. Over 18 booked days that contributes <strong>€576</strong> toward fixed costs and profit. At <strong>€35 per day</strong>, each day contributes €27.</p>
+<p>Dividing €576 by €27 gives 21.33 days. A rental day is a whole unit here, so the threshold rounds up to <strong>22 days</strong>. At 21 days the car would still fall €9 short. At 22 days it clears the target by €18.</p>
+<h2 id="the-limit-is-the-calendar">The limit is the calendar</h2>
+<p>Try changing the current bookings to <strong>26 days</strong>. At the original price, the car contributes €832. Even a full 30 days at the discounted rate contributes just €810. Under those conditions the discount cannot pay for itself within the month.</p>
+<p>I’d use the threshold to decide whether a promotion is worth testing. The next question is how many extra bookings a real price cut would bring. This model can’t predict demand.</p>
+<h2 id="assumptions">Assumptions</h2>
+<p>The car is available all month, the new rate applies to every booked day and the variable cost per day stays the same. Fixed costs cancel when comparing the same car over the same month. Cleaning fees per booking, downtime, taxes and commissions would need separate inputs.</p>
+<p><a href="analysis/study.py" download="study.py">Python calculation ↓</a> · <a href="analysis/test_study.py" download="test_study.py">Calculation tests ↓</a></p>
+</div>
+<p><a href="fuel-economy.html" class="next">Next project · Fuel economy →</a></p>
+
+</main>
+<footer class="wrap page-end">
+  <span>© 2026 Rugen Myrto</span>
+  <a class="code-link" href="https://github.com/rugenmyrto05/data-science-portfolio">Source on GitHub ↗</a>
+  <a class="toplink" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+
+
+</body></html>

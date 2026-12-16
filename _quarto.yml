@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - fuel-economy.qmd
+    - rental-pricing.qmd
+    - resume.qmd
+  resources:
+    - "assets/**"
+    - "analysis/*.csv"
+    - "analysis/*.py"
+    - "analysis/*.sql"
+    - ".nojekyll"
+
+website:
+  title: "Rugen Myrto"
+  search: false
+
+format:
+  html:
+    theme: none
+    minimal: true
+    toc: false
+    anchor-sections: false
+    template: _layout.html
+    html-math-method: plain
+    section-divs: false
+    link-external-icon: false
+    smooth-scroll: false
+
+lang: en

@@ -1,0 +1,90 @@
+---
+title: "Résumé"
+summary: "Rugen Myrto’s education, experience in campus events and restaurant operations, and data analysis skills."
+pagekind: resume
+---
+
+```{=html}
+<div class="resume-top">
+  <div><p class="eyebrow">Résumé</p><h1>Rugen Myrto<span>.</span></h1><a class="resume-contact" href="https://github.com/rugenmyrto05">github.com/rugenmyrto05 ↗</a></div>
+  <a class="primary" href="assets/Rugen_Myrto_Resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+</div>
+```
+
+:::: {.cv}
+::: {.cv-row}
+## Education
+
+::: {.entries}
+### Brigham Young University–Idaho
+
+Computer Science · Rexburg, Idaho
+
+Expected April 2028 · CSE Society and Entrepreneurship Society
+:::
+:::
+
+::: {.cv-row}
+## Experience
+
+::: {.entries}
+### Student Coordinator
+
+Brigham Young University–Idaho · Rexburg, Idaho
+
+*January 2025 – Present*
+
+- Coordinate equipment and room setup so campus events start on time.
+- Operate event equipment and help other crews when schedules overlap.
+
+### Restaurant Manager
+
+City Pizza Lungomare · Vlorë, Albania
+
+*June 2021 – September 2024*
+
+- Managed hiring, staff training, inventory and supply orders.
+- Worked with chefs on menu changes and trained servers to recommend items.
+- Led the restaurant team as annual revenue tripled between 2021 and 2024.
+
+### Restaurant Server
+
+City Pizza Lungomare · Vlorë, Albania
+
+*June 2018 – September 2020*
+
+- Took orders, checked on guests during meals and handled customer concerns.
+- Managed the restaurant’s social media accounts.
+:::
+:::
+
+::: {.cv-row}
+## Projects
+
+::: {.entries}
+### [Fuel economy comparison ↗](fuel-economy.html)
+
+Compared 38 vehicle models across two years using SQL and Python to measure how weighting affects average highway MPG.
+
+### [Rental pricing calculator ↗](rental-pricing.html)
+
+Modeled how changes in daily rates and costs affect the number of booked days a rental car needs to match its current earnings.
+:::
+:::
+
+::: {.cv-row}
+## Skills
+
+::: {.entries}
+**Data** · Python, Polars, SQL, SQLite, data visualization
+
+**Tools** · Quarto, Git, GitHub, Visual Studio Code
+
+**Operations** · Staff training, hiring, inventory management, customer service
+
+**Languages** · Albanian (native), English (professional proficiency)
+
+**Training** · Essentials of Java Programming, Tirana Center of Technology
+:::
+:::
+::::
